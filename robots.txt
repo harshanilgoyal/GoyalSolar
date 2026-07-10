@@ -3,4 +3,4 @@ Disallow:
 
 Disallow: /wp-content/uploads/wpo-plugins-tables-list.json
 
-Sitemap: http://goyalsolar.com/sitemap_index.xml
+Sitemap: https://goyalsolar.com/sitemap_index.xml
